@@ -1,4 +1,4 @@
-# WARNING - BETA QUALITY
+# UNRELEASED. Kept here for reference purposes
 
 ## This feature is not yet available in production
 
