@@ -1,1 +1,1 @@
-[![GSoC 2016](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)](https://github.com/owncloud/gallery/wiki/GSoC-2016)
+# [Nextcloud 12 Beta Introduces the Next Generation of Secure Collaboration ](https://nextcloud.com/blog/nextcloud-12-beta-introduces-the-next-generation-of-secure-collaboration/)
