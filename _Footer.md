@@ -1,1 +1,2 @@
-# [Nextcloud 12 Beta Introduces the Next Generation of Secure Collaboration ](https://nextcloud.com/blog/nextcloud-12-beta-introduces-the-next-generation-of-secure-collaboration/)
+# [Nextcloud Introducing Native Integrated End-to-end Encryption](https://nextcloud.com/blog/nextcloud-introducing-native-integrated-end-to-end-encryption/)
+# [Nextcloud Introduces Easy Website Builder with picoCMS](https://nextcloud.com/blog/nextcloud-introduces-easy-website-builder-for-education-edition-with-picocms/)
